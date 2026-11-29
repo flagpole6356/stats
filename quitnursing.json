@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T12:50:21.255Z",
+  "generated_at": "2026-11-29T12:50:21.197Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -535,6 +535,13 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "date": "2026-11-27",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    }
   ],
   "queries": [
@@ -585,9 +592,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 12,
     "ctr": 0,
-    "position": 6.5
+    "position": 6
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -698,9 +705,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0,
-    "position": 27.4
+    "position": 26
    }
   ],
   "by_country": [
@@ -714,9 +721,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 22,
     "ctr": 0,
-    "position": 28.3
+    "position": 27.1
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
