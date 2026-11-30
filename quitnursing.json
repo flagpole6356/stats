@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T12:50:21.197Z",
+  "generated_at": "2026-11-30T12:50:21.856Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261030",
-    "sessions": 8,
-    "activeUsers": 8,
-    "newUsers": 8,
-    "engagedSessions": 2,
-    "screenPageViews": 14
-   },
    {
     "date": "20261031",
     "sessions": 1,
@@ -115,15 +107,15 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 46,
-    "engagedSessions": 12
+    "sessions": 38,
+    "engagedSessions": 10
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 41,
-    "engagedSessions": 11
+    "sessions": 33,
+    "engagedSessions": 9
    },
    {
     "landingPage": "(not set)",
@@ -156,9 +148,9 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 78,
-    "activeUsers": 28,
-    "userEngagementDuration": 448
+    "screenPageViews": 68,
+    "activeUsers": 22,
+    "userEngagementDuration": 418
    },
    {
     "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
@@ -168,9 +160,9 @@
    },
    {
     "pagePath": "/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
-    "screenPageViews": 9,
-    "activeUsers": 3,
-    "userEngagementDuration": 109
+    "screenPageViews": 8,
+    "activeUsers": 2,
+    "userEngagementDuration": 108
    },
    {
     "pagePath": "/blog/",
@@ -180,14 +172,14 @@
    },
    {
     "pagePath": "/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
-    "screenPageViews": 6,
-    "activeUsers": 2,
-    "userEngagementDuration": 82
+    "screenPageViews": 5,
+    "activeUsers": 1,
+    "userEngagementDuration": 81
    },
    {
     "pagePath": "/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
-    "screenPageViews": 6,
-    "activeUsers": 2,
+    "screenPageViews": 5,
+    "activeUsers": 1,
     "userEngagementDuration": 189
    },
    {
@@ -233,16 +225,16 @@
     "userEngagementDuration": 31
    },
    {
-    "pagePath": "/blog/posts/where-are-the-women-in-fire-why-i’m-monetizing-this-blog-from-the-start/",
-    "screenPageViews": 2,
-    "activeUsers": 2,
-    "userEngagementDuration": 29
-   },
-   {
     "pagePath": "/recs/",
     "screenPageViews": 2,
     "activeUsers": 1,
     "userEngagementDuration": 6
+   },
+   {
+    "pagePath": "/blog/posts/where-are-the-women-in-fire-why-i’m-monetizing-this-blog-from-the-start/",
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 29
    },
    {
     "pagePath": "/disclosure/",
@@ -254,45 +246,33 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 37
+    "sessions": 33
    },
    {
     "country": "Netherlands",
     "sessions": 4
    },
    {
-    "country": "(not set)",
-    "sessions": 2
-   },
-   {
-    "country": "Canada",
-    "sessions": 1
-   },
-   {
     "country": "France",
-    "sessions": 1
-   },
-   {
-    "country": "India",
     "sessions": 1
    }
   ],
   "by_device_30d": [
    {
     "deviceCategory": "desktop",
-    "sessions": 28,
-    "engagedSessions": 11
+    "sessions": 25,
+    "engagedSessions": 9
    },
    {
     "deviceCategory": "mobile",
-    "sessions": 18,
+    "sessions": 13,
     "engagedSessions": 1
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 30
+    "sessions": 22
    },
    {
     "newVsReturning": "returning",
@@ -306,23 +286,23 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 147
+    "eventCount": 133
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 98
+    "eventCount": 92
    },
    {
     "eventName": "scroll",
-    "eventCount": 62
+    "eventCount": 60
    },
    {
     "eventName": "session_start",
-    "eventCount": 46
+    "eventCount": 38
    },
    {
     "eventName": "first_visit",
-    "eventCount": 30
+    "eventCount": 22
    },
    {
     "eventName": "form_start",
@@ -333,13 +313,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-10-29",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-10-30",
     "clicks": 0,
@@ -542,6 +515,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "date": "2026-11-28",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9.5
    }
   ],
   "queries": [
@@ -562,9 +542,9 @@
    {
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 8.5
+    "position": 8.7
    },
    {
     "query": "quitting nursing",
@@ -578,9 +558,9 @@
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 10,
+    "impressions": 13,
     "ctr": 0,
-    "position": 45.2
+    "position": 36.9
    },
    {
     "page": "https://quitnursing.com/blog/",
@@ -620,9 +600,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 9
+    "position": 9.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/why-i-quit-amazon-prime-and-got-76-95-back/",
@@ -665,9 +645,9 @@
     "page": "https://quitnursing.com/",
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 8.5
+    "position": 8.7
    },
    {
     "page": "https://quitnursing.com/",
@@ -705,12 +685,19 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 19,
+    "impressions": 23,
     "ctr": 0,
-    "position": 26
+    "position": 23.1
    }
   ],
   "by_country": [
+   {
+    "country": "bra",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
    {
     "country": "phl",
     "clicks": 0,
@@ -721,9 +708,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 22,
+    "impressions": 24,
     "ctr": 0,
-    "position": 27.1
+    "position": 25.6
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
