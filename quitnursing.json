@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T12:50:21.856Z",
+  "generated_at": "2026-12-01T12:50:21.302Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261031",
-    "sessions": 1,
-    "activeUsers": 1,
-    "newUsers": 0,
-    "engagedSessions": 0,
-    "screenPageViews": 1
-   },
    {
     "date": "20261101",
     "sessions": 2,
@@ -93,13 +85,27 @@
     "newUsers": 2,
     "engagedSessions": 0,
     "screenPageViews": 2
+   },
+   {
+    "date": "20261130",
+    "sessions": 3,
+    "activeUsers": 3,
+    "newUsers": 2,
+    "engagedSessions": 1,
+    "screenPageViews": 11
    }
   ],
   "by_source_7d": [
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 2,
+    "sessions": 5,
+    "engagedSessions": 1
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 1,
     "engagedSessions": 0
    }
   ],
@@ -107,15 +113,21 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 38,
-    "engagedSessions": 10
+    "sessions": 40,
+    "engagedSessions": 11
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 1,
+    "engagedSessions": 0
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 33,
-    "engagedSessions": 9
+    "sessions": 35,
+    "engagedSessions": 10
    },
    {
     "landingPage": "(not set)",
@@ -141,22 +153,52 @@
   "pages_7d": [
    {
     "pagePath": "/",
+    "screenPageViews": 6,
+    "activeUsers": 5
+   },
+   {
+    "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
     "screenPageViews": 2,
-    "activeUsers": 2
+    "activeUsers": 1
+   },
+   {
+    "pagePath": "/blog/",
+    "screenPageViews": 1,
+    "activeUsers": 1
+   },
+   {
+    "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
+    "screenPageViews": 1,
+    "activeUsers": 1
+   },
+   {
+    "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
+    "screenPageViews": 1,
+    "activeUsers": 1
+   },
+   {
+    "pagePath": "/recs/",
+    "screenPageViews": 1,
+    "activeUsers": 1
+   },
+   {
+    "pagePath": "/start-here/",
+    "screenPageViews": 1,
+    "activeUsers": 1
    }
   ],
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 68,
-    "activeUsers": 22,
-    "userEngagementDuration": 418
+    "screenPageViews": 71,
+    "activeUsers": 24,
+    "userEngagementDuration": 413
    },
    {
     "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
-    "screenPageViews": 9,
-    "activeUsers": 1,
-    "userEngagementDuration": 315
+    "screenPageViews": 10,
+    "activeUsers": 2,
+    "userEngagementDuration": 322
    },
    {
     "pagePath": "/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
@@ -166,9 +208,15 @@
    },
    {
     "pagePath": "/blog/",
-    "screenPageViews": 6,
-    "activeUsers": 1,
+    "screenPageViews": 7,
+    "activeUsers": 2,
     "userEngagementDuration": 77
+   },
+   {
+    "pagePath": "/start-here/",
+    "screenPageViews": 6,
+    "activeUsers": 2,
+    "userEngagementDuration": 147
    },
    {
     "pagePath": "/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
@@ -195,16 +243,16 @@
     "userEngagementDuration": 27
    },
    {
-    "pagePath": "/start-here/",
-    "screenPageViews": 5,
-    "activeUsers": 1,
-    "userEngagementDuration": 147
-   },
-   {
     "pagePath": "/blog/posts/i-cut-my-phone-bill-from-55-to-25-a-month-with-mint-mobile/",
     "screenPageViews": 4,
     "activeUsers": 2,
     "userEngagementDuration": 35
+   },
+   {
+    "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
+    "screenPageViews": 4,
+    "activeUsers": 2,
+    "userEngagementDuration": 31
    },
    {
     "pagePath": "/blog/posts/why-i-quit-amazon-prime-and-got-76-95-back/",
@@ -219,16 +267,16 @@
     "userEngagementDuration": 506
    },
    {
-    "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
-    "screenPageViews": 2,
-    "activeUsers": 1,
-    "userEngagementDuration": 31
+    "pagePath": "/recs/",
+    "screenPageViews": 3,
+    "activeUsers": 2,
+    "userEngagementDuration": 8
    },
    {
-    "pagePath": "/recs/",
-    "screenPageViews": 2,
+    "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
+    "screenPageViews": 1,
     "activeUsers": 1,
-    "userEngagementDuration": 6
+    "userEngagementDuration": 0
    },
    {
     "pagePath": "/blog/posts/where-are-the-women-in-fire-why-i’m-monetizing-this-blog-from-the-start/",
@@ -246,7 +294,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 33
+    "sessions": 35
    },
    {
     "country": "Netherlands",
@@ -260,19 +308,19 @@
   "by_device_30d": [
    {
     "deviceCategory": "desktop",
-    "sessions": 25,
+    "sessions": 24,
     "engagedSessions": 9
    },
    {
     "deviceCategory": "mobile",
-    "sessions": 13,
-    "engagedSessions": 1
+    "sessions": 16,
+    "engagedSessions": 2
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 22
+    "sessions": 24
    },
    {
     "newVsReturning": "returning",
@@ -286,7 +334,7 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 133
+    "eventCount": 143
    },
    {
     "eventName": "user_engagement",
@@ -294,15 +342,15 @@
    },
    {
     "eventName": "scroll",
-    "eventCount": 60
+    "eventCount": 61
    },
    {
     "eventName": "session_start",
-    "eventCount": 38
+    "eventCount": 40
    },
    {
     "eventName": "first_visit",
-    "eventCount": 22
+    "eventCount": 24
    },
    {
     "eventName": "form_start",
@@ -313,13 +361,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-10-30",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-10-31",
     "clicks": 0,
@@ -522,6 +563,13 @@
     "impressions": 4,
     "ctr": 0,
     "position": 9.5
+   },
+   {
+    "date": "2026-11-29",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 83
    }
   ],
   "queries": [
@@ -582,6 +630,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
+   },
+   {
+    "page": "https://quitnursing.com/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 83
    },
    {
     "page": "https://quitnursing.com/blog/posts/slashing-my-subscriptions-why-i-canceled-netflix-oura-and-webflow/",
@@ -685,18 +740,25 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 23,
+    "impressions": 25,
     "ctr": 0,
-    "position": 23.1
+    "position": 27.9
    }
   ],
   "by_country": [
    {
+    "country": "bgd",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 72
+   },
+   {
     "country": "bra",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 9.5
+    "position": 37.7
    },
    {
     "country": "phl",
