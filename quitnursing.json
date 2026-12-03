@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T12:50:21.272Z",
+  "generated_at": "2026-12-03T12:50:21.858Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261102",
-    "sessions": 2,
-    "activeUsers": 1,
-    "newUsers": 0,
-    "engagedSessions": 1,
-    "screenPageViews": 2
-   },
    {
     "date": "20261103",
     "sessions": 5,
@@ -99,19 +91,19 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 38,
-    "engagedSessions": 10
+    "sessions": 36,
+    "engagedSessions": 9
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 33,
-    "engagedSessions": 9
+    "sessions": 32,
+    "engagedSessions": 8
    },
    {
     "landingPage": "(not set)",
-    "sessions": 2,
+    "sessions": 1,
     "engagedSessions": 0
    },
    {
@@ -170,7 +162,7 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 69,
+    "screenPageViews": 68,
     "activeUsers": 23,
     "userEngagementDuration": 403
    },
@@ -199,12 +191,6 @@
     "userEngagementDuration": 147
    },
    {
-    "pagePath": "/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
-    "screenPageViews": 5,
-    "activeUsers": 1,
-    "userEngagementDuration": 81
-   },
-   {
     "pagePath": "/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
     "screenPageViews": 5,
     "activeUsers": 1,
@@ -221,6 +207,12 @@
     "screenPageViews": 5,
     "activeUsers": 1,
     "userEngagementDuration": 27
+   },
+   {
+    "pagePath": "/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
+    "screenPageViews": 4,
+    "activeUsers": 1,
+    "userEngagementDuration": 62
    },
    {
     "pagePath": "/blog/posts/i-cut-my-phone-bill-from-55-to-25-a-month-with-mint-mobile/",
@@ -274,7 +266,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 33
+    "sessions": 31
    },
    {
     "country": "Netherlands",
@@ -288,8 +280,8 @@
   "by_device_30d": [
    {
     "deviceCategory": "desktop",
-    "sessions": 23,
-    "engagedSessions": 8
+    "sessions": 21,
+    "engagedSessions": 7
    },
    {
     "deviceCategory": "mobile",
@@ -304,7 +296,7 @@
    },
    {
     "newVsReturning": "returning",
-    "sessions": 13
+    "sessions": 11
    },
    {
     "newVsReturning": "(not set)",
@@ -314,19 +306,19 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 140
+    "eventCount": 138
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 90
+    "eventCount": 88
    },
    {
     "eventName": "scroll",
-    "eventCount": 61
+    "eventCount": 60
    },
    {
     "eventName": "session_start",
-    "eventCount": 38
+    "eventCount": 36
    },
    {
     "eventName": "first_visit",
@@ -341,13 +333,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-01",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-11-02",
     "clicks": 0,
@@ -550,6 +535,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 9.3
+   },
+   {
+    "date": "2026-12-01",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 41.7
    }
   ],
   "queries": [
@@ -600,16 +592,16 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0,
     "position": 6.2
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 9
+    "position": 8
    },
    {
     "page": "https://quitnursing.com/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
@@ -659,6 +651,13 @@
     "impressions": 4,
     "ctr": 0,
     "position": 25.5
+   },
+   {
+    "page": "https://quitnursing.com/contact/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 112
    },
    {
     "page": "https://quitnursing.com/disclosure/",
@@ -713,16 +712,16 @@
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0,
-    "position": 21
+    "position": 31.9
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 28,
+    "impressions": 29,
     "ctr": 0,
-    "position": 25.9
+    "position": 25.3
    }
   ],
   "by_country": [
@@ -741,6 +740,13 @@
     "position": 37.7
    },
    {
+    "country": "ind",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 112
+   },
+   {
     "country": "phl",
     "clicks": 0,
     "impressions": 2,
@@ -748,11 +754,18 @@
     "position": 1.5
    },
    {
+    "country": "pol",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
     "country": "usa",
     "clicks": 0,
-    "impressions": 27,
+    "impressions": 28,
     "ctr": 0,
-    "position": 23.8
+    "position": 23.2
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
