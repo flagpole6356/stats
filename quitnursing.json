@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T12:50:21.235Z",
+  "generated_at": "2026-12-05T12:50:21.233Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261104",
-    "sessions": 5,
-    "activeUsers": 4,
-    "newUsers": 3,
-    "engagedSessions": 1,
-    "screenPageViews": 11
-   },
    {
     "date": "20261110",
     "sessions": 7,
@@ -83,7 +75,7 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 6,
+    "sessions": 4,
     "engagedSessions": 1
    }
   ],
@@ -91,20 +83,15 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 32,
-    "engagedSessions": 7
+    "sessions": 27,
+    "engagedSessions": 6
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 28,
-    "engagedSessions": 6
-   },
-   {
-    "landingPage": "(not set)",
-    "sessions": 1,
-    "engagedSessions": 0
+    "sessions": 24,
+    "engagedSessions": 5
    },
    {
     "landingPage": "/blog",
@@ -125,8 +112,8 @@
   "pages_7d": [
    {
     "pagePath": "/",
-    "screenPageViews": 7,
-    "activeUsers": 6
+    "screenPageViews": 5,
+    "activeUsers": 4
    },
    {
     "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
@@ -162,13 +149,13 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 46,
-    "activeUsers": 21,
-    "userEngagementDuration": 226
+    "screenPageViews": 38,
+    "activeUsers": 18,
+    "userEngagementDuration": 225
    },
    {
     "pagePath": "/blog/",
-    "screenPageViews": 6,
+    "screenPageViews": 5,
     "activeUsers": 2,
     "userEngagementDuration": 77
    },
@@ -209,22 +196,10 @@
     "userEngagementDuration": 11
    },
    {
-    "pagePath": "/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
-    "screenPageViews": 2,
-    "activeUsers": 2,
-    "userEngagementDuration": 0
-   },
-   {
     "pagePath": "/recs/",
     "screenPageViews": 2,
     "activeUsers": 2,
     "userEngagementDuration": 5
-   },
-   {
-    "pagePath": "/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 0
    },
    {
     "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
@@ -239,6 +214,12 @@
     "userEngagementDuration": 0
    },
    {
+    "pagePath": "/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 0
+   },
+   {
     "pagePath": "/disclosure/",
     "screenPageViews": 1,
     "activeUsers": 1,
@@ -248,7 +229,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 27
+    "sessions": 22
    },
    {
     "country": "Netherlands",
@@ -261,24 +242,24 @@
   ],
   "by_device_30d": [
    {
-    "deviceCategory": "desktop",
-    "sessions": 18,
-    "engagedSessions": 5
-   },
-   {
     "deviceCategory": "mobile",
     "sessions": 14,
     "engagedSessions": 2
+   },
+   {
+    "deviceCategory": "desktop",
+    "sessions": 13,
+    "engagedSessions": 4
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 21
+    "sessions": 18
    },
    {
     "newVsReturning": "returning",
-    "sessions": 9
+    "sessions": 7
    },
    {
     "newVsReturning": "(not set)",
@@ -288,23 +269,23 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 82
+    "eventCount": 71
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 45
+    "eventCount": 43
    },
    {
     "eventName": "scroll",
-    "eventCount": 35
-   },
-   {
-    "eventName": "session_start",
     "eventCount": 32
    },
    {
+    "eventName": "session_start",
+    "eventCount": 27
+   },
+   {
     "eventName": "first_visit",
-    "eventCount": 21
+    "eventCount": 18
    },
    {
     "eventName": "form_start",
@@ -315,13 +296,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-03",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-11-04",
     "clicks": 0,
@@ -524,6 +498,13 @@
     "impressions": 4,
     "ctr": 0,
     "position": 31.3
+   },
+   {
+    "date": "2026-12-03",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 29.3
    }
   ],
   "queries": [
@@ -544,9 +525,9 @@
    {
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0,
-    "position": 8.8
+    "position": 13.4
    },
    {
     "query": "quitting nursing",
@@ -560,9 +541,9 @@
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 16,
+    "impressions": 19,
     "ctr": 0,
-    "position": 37.6
+    "position": 34.7
    },
    {
     "page": "https://quitnursing.com/blog/",
@@ -602,9 +583,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 7.2
+    "position": 15.7
    },
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
@@ -661,9 +642,9 @@
     "page": "https://quitnursing.com/",
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0,
-    "position": 8.8
+    "position": 13.4
    },
    {
     "page": "https://quitnursing.com/",
@@ -694,16 +675,16 @@
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 11,
     "ctr": 0,
-    "position": 26.2
+    "position": 25.9
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 31,
+    "impressions": 33,
     "ctr": 0,
-    "position": 27.3
+    "position": 27.7
    }
   ],
   "by_country": [
@@ -720,6 +701,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 37.7
+   },
+   {
+    "country": "idn",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 58
    },
    {
     "country": "ind",
@@ -745,9 +733,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 35,
     "ctr": 0,
-    "position": 24.2
+    "position": 23.8
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
