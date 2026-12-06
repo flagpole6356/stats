@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T12:50:21.233Z",
+  "generated_at": "2026-12-06T12:50:21.085Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -297,13 +297,6 @@
  "gsc": {
   "daily": [
    {
-    "date": "2026-11-04",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
-   {
     "date": "2026-11-05",
     "clicks": 0,
     "impressions": 1,
@@ -505,6 +498,13 @@
     "impressions": 4,
     "ctr": 0,
     "position": 29.3
+   },
+   {
+    "date": "2026-12-04",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 52
    }
   ],
   "queries": [
@@ -532,18 +532,18 @@
    {
     "query": "quitting nursing",
     "clicks": 0,
-    "impressions": 10,
+    "impressions": 11,
     "ctr": 0,
-    "position": 54.7
+    "position": 54.5
    }
   ],
   "pages": [
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 19,
+    "impressions": 20,
     "ctr": 0,
-    "position": 34.7
+    "position": 35.6
    },
    {
     "page": "https://quitnursing.com/blog/",
@@ -650,9 +650,9 @@
     "page": "https://quitnursing.com/",
     "query": "quitting nursing",
     "clicks": 0,
-    "impressions": 10,
+    "impressions": 11,
     "ctr": 0,
-    "position": 54.7
+    "position": 54.5
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -682,9 +682,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 34,
     "ctr": 0,
-    "position": 27.7
+    "position": 28.4
    }
   ],
   "by_country": [
@@ -733,9 +733,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 35,
+    "impressions": 36,
     "ctr": 0,
-    "position": 23.8
+    "position": 24.6
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
