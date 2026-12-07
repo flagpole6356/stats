@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T12:50:21.085Z",
+  "generated_at": "2026-12-07T12:50:21.025Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -297,13 +297,6 @@
  "gsc": {
   "daily": [
    {
-    "date": "2026-11-05",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
     "date": "2026-11-06",
     "clicks": 0,
     "impressions": 3,
@@ -505,6 +498,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 52
+   },
+   {
+    "date": "2026-12-05",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    }
   ],
   "queries": [
