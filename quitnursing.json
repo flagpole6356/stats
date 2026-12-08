@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T12:50:21.025Z",
+  "generated_at": "2026-12-08T12:50:20.944Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -75,8 +75,8 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 4,
-    "engagedSessions": 1
+    "sessions": 1,
+    "engagedSessions": 0
    }
   ],
   "by_source_30d": [
@@ -112,36 +112,6 @@
   "pages_7d": [
    {
     "pagePath": "/",
-    "screenPageViews": 5,
-    "activeUsers": 4
-   },
-   {
-    "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
-    "screenPageViews": 2,
-    "activeUsers": 1
-   },
-   {
-    "pagePath": "/blog/",
-    "screenPageViews": 1,
-    "activeUsers": 1
-   },
-   {
-    "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
-    "screenPageViews": 1,
-    "activeUsers": 1
-   },
-   {
-    "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
-    "screenPageViews": 1,
-    "activeUsers": 1
-   },
-   {
-    "pagePath": "/recs/",
-    "screenPageViews": 1,
-    "activeUsers": 1
-   },
-   {
-    "pagePath": "/start-here/",
     "screenPageViews": 1,
     "activeUsers": 1
    }
@@ -296,13 +266,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-06",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 1
-   },
    {
     "date": "2026-11-07",
     "clicks": 0,
@@ -505,6 +468,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "date": "2026-12-06",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
    }
   ],
   "queries": [
@@ -546,18 +516,11 @@
     "position": 35.6
    },
    {
-    "page": "https://quitnursing.com/blog/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 1
-   },
-   {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 14,
     "ctr": 0,
-    "position": 6.1
+    "position": 5.5
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -574,46 +537,25 @@
     "position": 83
    },
    {
-    "page": "https://quitnursing.com/blog/posts/slashing-my-subscriptions-why-i-canceled-netflix-oura-and-webflow/",
+    "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
     "clicks": 0,
     "impressions": 3,
     "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
-    "clicks": 0,
-    "impressions": 6,
-    "ctr": 0,
-    "position": 15.7
+    "position": 25.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 1,
     "ctr": 0,
-    "position": 9.3
-   },
-   {
-    "page": "https://quitnursing.com/blog/posts/why-i-quit-amazon-prime-and-got-76-95-back/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://quitnursing.com/blog/posts/why-i-started-this-blog/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 5
+    "position": 10
    },
    {
     "page": "https://quitnursing.com/calculator/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 1,
     "ctr": 0,
-    "position": 25.5
+    "position": 93
    },
    {
     "page": "https://quitnursing.com/contact/",
@@ -621,20 +563,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 112
-   },
-   {
-    "page": "https://quitnursing.com/disclosure/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 2
-   },
-   {
-    "page": "https://quitnursing.com/recs/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 4
    }
   ],
   "query_by_page": [
@@ -675,16 +603,16 @@
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 8,
     "ctr": 0,
-    "position": 25.9
+    "position": 35.3
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 34,
+    "impressions": 36,
     "ctr": 0,
-    "position": 28.4
+    "position": 27.2
    }
   ],
   "by_country": [
@@ -733,9 +661,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 36,
+    "impressions": 35,
     "ctr": 0,
-    "position": 24.6
+    "position": 25.7
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
