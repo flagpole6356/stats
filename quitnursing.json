@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T12:50:20.944Z",
+  "generated_at": "2026-12-09T12:50:21.348Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -267,13 +267,6 @@
  "gsc": {
   "daily": [
    {
-    "date": "2026-11-07",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
-   {
     "date": "2026-11-08",
     "clicks": 0,
     "impressions": 2,
@@ -475,6 +468,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 8
+   },
+   {
+    "date": "2026-12-07",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
    }
   ],
   "queries": [
@@ -518,9 +518,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 14,
+    "impressions": 15,
     "ctr": 0,
-    "position": 5.5
+    "position": 5.9
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -610,9 +610,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 36,
+    "impressions": 37,
     "ctr": 0,
-    "position": 27.2
+    "position": 26.8
    }
   ],
   "by_country": [
@@ -647,9 +647,9 @@
    {
     "country": "phl",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 1.5
+    "position": 4.7
    },
    {
     "country": "pol",
