@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T12:50:21.348Z",
+  "generated_at": "2026-12-10T12:50:21.361Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -267,13 +267,6 @@
  "gsc": {
   "daily": [
    {
-    "date": "2026-11-08",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 52
-   },
-   {
     "date": "2026-11-09",
     "clicks": 0,
     "impressions": 0,
@@ -475,16 +468,16 @@
     "impressions": 1,
     "ctr": 0,
     "position": 11
+   },
+   {
+    "date": "2026-12-08",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "queries": [
-   {
-    "query": "can i afford to quit my job calculator",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 93
-   },
    {
     "query": "is it worth switching internet providers to save $20 a month?",
     "clicks": 0,
@@ -518,9 +511,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 14,
     "ctr": 0,
-    "position": 5.9
+    "position": 5.5
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -549,13 +542,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 10
-   },
-   {
-    "page": "https://quitnursing.com/calculator/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 93
    },
    {
     "page": "https://quitnursing.com/contact/",
@@ -589,30 +575,22 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
-   },
-   {
-    "page": "https://quitnursing.com/calculator/",
-    "query": "can i afford to quit my job calculator",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 93
    }
   ],
   "by_device": [
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
-    "position": 35.3
+    "position": 27
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 37,
+    "impressions": 36,
     "ctr": 0,
-    "position": 26.8
+    "position": 27.2
    }
   ],
   "by_country": [
@@ -661,9 +639,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 35,
+    "impressions": 33,
     "ctr": 0,
-    "position": 25.7
+    "position": 24.1
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
