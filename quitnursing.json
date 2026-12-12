@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T12:50:20.985Z",
+  "generated_at": "2026-12-12T12:50:20.920Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -213,13 +213,6 @@
  "gsc": {
   "daily": [
    {
-    "date": "2026-11-10",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
     "date": "2026-11-11",
     "clicks": 0,
     "impressions": 1,
@@ -421,6 +414,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 29.5
+   },
+   {
+    "date": "2026-12-10",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 8
    }
   ],
   "queries": [
@@ -441,9 +441,9 @@
    {
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 13.4
+    "position": 12.5
    },
    {
     "query": "quitting nursing",
@@ -457,16 +457,16 @@
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 20,
+    "impressions": 21,
     "ctr": 0,
-    "position": 35.6
+    "position": 34.2
    },
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 17,
     "ctr": 0,
-    "position": 5.6
+    "position": 6.4
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -516,9 +516,9 @@
     "page": "https://quitnursing.com/",
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 13.4
+    "position": 12.5
    },
    {
     "page": "https://quitnursing.com/",
@@ -556,9 +556,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 37,
+    "impressions": 40,
     "ctr": 0,
-    "position": 26.7
+    "position": 25.4
    }
   ],
   "by_country": [
@@ -593,9 +593,9 @@
    {
     "country": "phl",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 4.7
+    "position": 6
    },
    {
     "country": "pol",
@@ -605,11 +605,18 @@
     "position": 6
    },
    {
+    "country": "twn",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
     "country": "usa",
     "clicks": 0,
-    "impressions": 35,
+    "impressions": 38,
     "ctr": 0,
-    "position": 24.4
+    "position": 23
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
