@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T12:50:20.920Z",
+  "generated_at": "2026-12-13T12:50:20.982Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261112",
-    "sessions": 1,
-    "activeUsers": 1,
-    "newUsers": 0,
-    "engagedSessions": 1,
-    "screenPageViews": 4
-   },
    {
     "date": "20261115",
     "sessions": 1,
@@ -68,24 +60,24 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 20,
-    "engagedSessions": 4
+    "sessions": 19,
+    "engagedSessions": 3
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 20,
-    "engagedSessions": 4
+    "sessions": 19,
+    "engagedSessions": 3
    }
   ],
   "pages_7d": [],
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 31,
+    "screenPageViews": 29,
     "activeUsers": 16,
-    "userEngagementDuration": 170
+    "userEngagementDuration": 158
    },
    {
     "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
@@ -100,12 +92,6 @@
     "userEngagementDuration": 22
    },
    {
-    "pagePath": "/start-here/",
-    "screenPageViews": 4,
-    "activeUsers": 2,
-    "userEngagementDuration": 139
-   },
-   {
     "pagePath": "/blog/",
     "screenPageViews": 3,
     "activeUsers": 2,
@@ -118,16 +104,16 @@
     "userEngagementDuration": 9
    },
    {
+    "pagePath": "/start-here/",
+    "screenPageViews": 3,
+    "activeUsers": 2,
+    "userEngagementDuration": 106
+   },
+   {
     "pagePath": "/recs/",
     "screenPageViews": 2,
     "activeUsers": 2,
     "userEngagementDuration": 5
-   },
-   {
-    "pagePath": "/blog/posts/housing-part-1-why-i-haven’t-written-about-housing-yet-and-the-66-letter-that-started-it-all/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 240
    },
    {
     "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
@@ -145,7 +131,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 17
+    "sessions": 16
    },
    {
     "country": "Netherlands",
@@ -164,8 +150,8 @@
    },
    {
     "deviceCategory": "desktop",
-    "sessions": 7,
-    "engagedSessions": 2
+    "sessions": 6,
+    "engagedSessions": 1
    }
   ],
   "new_returning_30d": [
@@ -175,7 +161,7 @@
    },
    {
     "newVsReturning": "returning",
-    "sessions": 5
+    "sessions": 4
    },
    {
     "newVsReturning": "(not set)",
@@ -185,19 +171,19 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 54
+    "eventCount": 50
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 30
+    "eventCount": 26
    },
    {
     "eventName": "scroll",
-    "eventCount": 25
+    "eventCount": 22
    },
    {
     "eventName": "session_start",
-    "eventCount": 20
+    "eventCount": 19
    },
    {
     "eventName": "first_visit",
@@ -212,13 +198,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-11",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
    {
     "date": "2026-11-12",
     "clicks": 0,
@@ -421,6 +400,13 @@
     "impressions": 4,
     "ctr": 0,
     "position": 8
+   },
+   {
+    "date": "2026-12-11",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7
    }
   ],
   "queries": [
@@ -464,9 +450,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 17,
+    "impressions": 18,
     "ctr": 0,
-    "position": 6.4
+    "position": 6.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -488,6 +474,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 25.3
+   },
+   {
+    "page": "https://quitnursing.com/blog/posts/travel-hacking-for-beginners-my-first-two-tries-with-chase-points/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    },
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
@@ -556,9 +549,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 40,
+    "impressions": 42,
     "ctr": 0,
-    "position": 25.4
+    "position": 24.6
    }
   ],
   "by_country": [
@@ -614,9 +607,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 38,
+    "impressions": 40,
     "ctr": 0,
-    "position": 23
+    "position": 22.3
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
