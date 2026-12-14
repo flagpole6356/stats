@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T12:50:20.982Z",
+  "generated_at": "2026-12-14T12:50:22.221Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -198,13 +198,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-12",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-11-13",
     "clicks": 0,
@@ -407,6 +400,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 7
+   },
+   {
+    "date": "2026-12-12",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7
    }
   ],
   "queries": [
@@ -450,9 +450,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 0,
-    "impressions": 18,
+    "impressions": 20,
     "ctr": 0,
-    "position": 6.3
+    "position": 6.2
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -492,9 +492,9 @@
    {
     "page": "https://quitnursing.com/calculator/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 52
+    "position": 32
    },
    {
     "page": "https://quitnursing.com/contact/",
@@ -542,16 +542,16 @@
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 9,
     "ctr": 0,
-    "position": 30.1
+    "position": 28.1
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 42,
+    "impressions": 44,
     "ctr": 0,
-    "position": 24.6
+    "position": 23.7
    }
   ],
   "by_country": [
@@ -607,9 +607,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 40,
+    "impressions": 43,
     "ctr": 0,
-    "position": 22.3
+    "position": 21.2
    }
   ],
   "note": "Search Console data lags about 2-3 days; recent days may be missing or partial."
