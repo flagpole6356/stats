@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T12:50:22.221Z",
+  "generated_at": "2026-12-15T12:50:21.135Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -53,30 +53,51 @@
     "newUsers": 1,
     "engagedSessions": 0,
     "screenPageViews": 1
+   },
+   {
+    "date": "20261214",
+    "sessions": 1,
+    "activeUsers": 1,
+    "newUsers": 1,
+    "engagedSessions": 0,
+    "screenPageViews": 1
    }
   ],
-  "by_source_7d": [],
+  "by_source_7d": [
+   {
+    "sessionSource": "(direct)",
+    "sessionMedium": "(none)",
+    "sessions": 1,
+    "engagedSessions": 0
+   }
+  ],
   "by_source_30d": [
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 19,
+    "sessions": 20,
     "engagedSessions": 3
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 19,
+    "sessions": 20,
     "engagedSessions": 3
    }
   ],
-  "pages_7d": [],
+  "pages_7d": [
+   {
+    "pagePath": "/",
+    "screenPageViews": 1,
+    "activeUsers": 1
+   }
+  ],
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 29,
-    "activeUsers": 16,
+    "screenPageViews": 30,
+    "activeUsers": 17,
     "userEngagementDuration": 158
    },
    {
@@ -131,7 +152,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 16
+    "sessions": 17
    },
    {
     "country": "Netherlands",
@@ -145,7 +166,7 @@
   "by_device_30d": [
    {
     "deviceCategory": "mobile",
-    "sessions": 13,
+    "sessions": 14,
     "engagedSessions": 2
    },
    {
@@ -157,7 +178,7 @@
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 14
+    "sessions": 15
    },
    {
     "newVsReturning": "returning",
@@ -171,7 +192,7 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 50
+    "eventCount": 51
    },
    {
     "eventName": "user_engagement",
@@ -183,11 +204,11 @@
    },
    {
     "eventName": "session_start",
-    "eventCount": 19
+    "eventCount": 20
    },
    {
     "eventName": "first_visit",
-    "eventCount": 14
+    "eventCount": 15
    },
    {
     "eventName": "form_start",
@@ -198,13 +219,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-13",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-11-14",
     "clicks": 0,
@@ -407,6 +421,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 7
+   },
+   {
+    "date": "2026-12-13",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "queries": [
