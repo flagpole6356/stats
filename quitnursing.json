@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T12:50:21.127Z",
+  "generated_at": "2026-12-17T12:50:20.941Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261116",
-    "sessions": 5,
-    "activeUsers": 4,
-    "newUsers": 3,
-    "engagedSessions": 1,
-    "screenPageViews": 27
-   },
    {
     "date": "20261118",
     "sessions": 7,
@@ -67,15 +59,15 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 19,
-    "engagedSessions": 3
+    "sessions": 14,
+    "engagedSessions": 2
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 19,
-    "engagedSessions": 3
+    "sessions": 14,
+    "engagedSessions": 2
    }
   ],
   "pages_7d": [
@@ -88,45 +80,21 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 29,
-    "activeUsers": 17,
-    "userEngagementDuration": 158
+    "screenPageViews": 15,
+    "activeUsers": 13,
+    "userEngagementDuration": 54
    },
    {
     "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
-    "screenPageViews": 4,
-    "activeUsers": 2,
-    "userEngagementDuration": 31
-   },
-   {
-    "pagePath": "/calculator/",
-    "screenPageViews": 4,
+    "screenPageViews": 2,
     "activeUsers": 1,
-    "userEngagementDuration": 22
+    "userEngagementDuration": 0
    },
    {
     "pagePath": "/blog/",
-    "screenPageViews": 3,
-    "activeUsers": 2,
-    "userEngagementDuration": 17
-   },
-   {
-    "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
-    "screenPageViews": 3,
-    "activeUsers": 2,
-    "userEngagementDuration": 9
-   },
-   {
-    "pagePath": "/start-here/",
-    "screenPageViews": 3,
-    "activeUsers": 2,
-    "userEngagementDuration": 106
-   },
-   {
-    "pagePath": "/recs/",
-    "screenPageViews": 2,
-    "activeUsers": 2,
-    "userEngagementDuration": 5
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 0
    },
    {
     "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
@@ -135,7 +103,25 @@
     "userEngagementDuration": 0
    },
    {
+    "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 7
+   },
+   {
     "pagePath": "/disclosure/",
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 0
+   },
+   {
+    "pagePath": "/recs/",
+    "screenPageViews": 1,
+    "activeUsers": 1,
+    "userEngagementDuration": 2
+   },
+   {
+    "pagePath": "/start-here/",
     "screenPageViews": 1,
     "activeUsers": 1,
     "userEngagementDuration": 0
@@ -144,76 +130,61 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 16
+    "sessions": 12
    },
    {
     "country": "Netherlands",
     "sessions": 2
-   },
-   {
-    "country": "France",
-    "sessions": 1
    }
   ],
   "by_device_30d": [
    {
     "deviceCategory": "mobile",
-    "sessions": 14,
+    "sessions": 12,
     "engagedSessions": 2
    },
    {
     "deviceCategory": "desktop",
-    "sessions": 5,
-    "engagedSessions": 1
+    "sessions": 2,
+    "engagedSessions": 0
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 15
+    "sessions": 12
    },
    {
     "newVsReturning": "returning",
-    "sessions": 4
+    "sessions": 2
    }
   ],
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 50
-   },
-   {
-    "eventName": "user_engagement",
-    "eventCount": 26
-   },
-   {
-    "eventName": "scroll",
-    "eventCount": 22
+    "eventCount": 23
    },
    {
     "eventName": "session_start",
-    "eventCount": 19
+    "eventCount": 14
    },
    {
     "eventName": "first_visit",
-    "eventCount": 15
+    "eventCount": 12
    },
    {
-    "eventName": "form_start",
-    "eventCount": 1
+    "eventName": "scroll",
+    "eventCount": 3
+   },
+   {
+    "eventName": "user_engagement",
+    "eventCount": 3
    }
   ],
   "outbound_clicks_30d": []
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-15",
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "date": "2026-11-16",
     "clicks": 0,
@@ -416,6 +387,13 @@
     "impressions": 2,
     "ctr": 50,
     "position": 10
+   },
+   {
+    "date": "2026-12-15",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "queries": [
