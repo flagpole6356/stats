@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T12:50:21.079Z",
+  "generated_at": "2026-12-19T12:50:21.512Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261118",
-    "sessions": 7,
-    "activeUsers": 7,
-    "newUsers": 6,
-    "engagedSessions": 1,
-    "screenPageViews": 8
-   },
    {
     "date": "20261127",
     "sessions": 2,
@@ -59,15 +51,15 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 14,
-    "engagedSessions": 2
+    "sessions": 7,
+    "engagedSessions": 1
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 14,
-    "engagedSessions": 2
+    "sessions": 7,
+    "engagedSessions": 1
    }
   ],
   "pages_7d": [
@@ -80,9 +72,9 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 15,
-    "activeUsers": 13,
-    "userEngagementDuration": 54
+    "screenPageViews": 8,
+    "activeUsers": 7,
+    "userEngagementDuration": 0
    },
    {
     "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
@@ -109,12 +101,6 @@
     "userEngagementDuration": 7
    },
    {
-    "pagePath": "/disclosure/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 0
-   },
-   {
     "pagePath": "/recs/",
     "screenPageViews": 1,
     "activeUsers": 1,
@@ -130,68 +116,52 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 12
-   },
-   {
-    "country": "Netherlands",
-    "sessions": 2
+    "sessions": 7
    }
   ],
   "by_device_30d": [
    {
     "deviceCategory": "mobile",
-    "sessions": 12,
-    "engagedSessions": 2
-   },
-   {
-    "deviceCategory": "desktop",
-    "sessions": 2,
-    "engagedSessions": 0
+    "sessions": 7,
+    "engagedSessions": 1
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 12
+    "sessions": 6
    },
    {
     "newVsReturning": "returning",
-    "sessions": 2
+    "sessions": 1
    }
   ],
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 23
+    "eventCount": 15
    },
    {
     "eventName": "session_start",
-    "eventCount": 14
+    "eventCount": 7
    },
    {
     "eventName": "first_visit",
-    "eventCount": 12
+    "eventCount": 6
    },
    {
     "eventName": "scroll",
-    "eventCount": 3
+    "eventCount": 1
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 3
+    "eventCount": 1
    }
   ],
   "outbound_clicks_30d": []
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-17",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 58
-   },
    {
     "date": "2026-11-18",
     "clicks": 0,
@@ -394,6 +364,13 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "date": "2026-12-17",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 4
    }
   ],
   "queries": [
@@ -421,25 +398,25 @@
    {
     "query": "quitting nursing",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 10,
     "ctr": 0,
-    "position": 54.5
+    "position": 54.1
    }
   ],
   "pages": [
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 1,
-    "impressions": 21,
-    "ctr": 4.76,
-    "position": 6.3
+    "impressions": 22,
+    "ctr": 4.55,
+    "position": 6.4
    },
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 20,
     "ctr": 0,
-    "position": 34.2
+    "position": 33
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -458,9 +435,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 25.3
+    "position": 19.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/travel-hacking-for-beginners-my-first-two-tries-with-chase-points/",
@@ -504,9 +481,9 @@
     "page": "https://quitnursing.com/",
     "query": "quitting nursing",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 10,
     "ctr": 0,
-    "position": 54.5
+    "position": 54.1
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -529,9 +506,9 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 45,
-    "ctr": 2.22,
-    "position": 23.4
+    "impressions": 46,
+    "ctr": 2.17,
+    "position": 21.8
    },
    {
     "device": "DESKTOP",
@@ -545,9 +522,9 @@
    {
     "country": "usa",
     "clicks": 1,
-    "impressions": 45,
-    "ctr": 2.22,
-    "position": 20.7
+    "impressions": 46,
+    "ctr": 2.17,
+    "position": 19.2
    },
    {
     "country": "bgd",
