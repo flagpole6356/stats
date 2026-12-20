@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T12:50:21.512Z",
+  "generated_at": "2026-12-20T12:50:20.982Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -162,13 +162,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-18",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 7
-   },
    {
     "date": "2026-11-19",
     "clicks": 0,
@@ -371,9 +364,23 @@
     "impressions": 2,
     "ctr": 0,
     "position": 4
+   },
+   {
+    "date": "2026-12-18",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 6
    }
   ],
   "queries": [
+   {
+    "query": "arc'teryx trash can review 2024",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
    {
     "query": "can i afford to quit my job calculator",
     "clicks": 0,
@@ -409,7 +416,7 @@
     "clicks": 1,
     "impressions": 22,
     "ctr": 4.55,
-    "position": 6.4
+    "position": 6.3
    },
    {
     "page": "https://quitnursing.com/",
@@ -417,6 +424,13 @@
     "impressions": 20,
     "ctr": 0,
     "position": 33
+   },
+   {
+    "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -486,6 +500,14 @@
     "position": 54.1
    },
    {
+    "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
+    "query": "arc'teryx trash can review 2024",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
     "query": "is it worth switching internet providers to save $20 a month?",
     "clicks": 0,
@@ -508,14 +530,14 @@
     "clicks": 1,
     "impressions": 46,
     "ctr": 2.17,
-    "position": 21.8
+    "position": 21.7
    },
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 10,
+    "impressions": 11,
     "ctr": 0,
-    "position": 26.3
+    "position": 24.5
    }
   ],
   "by_country": [
@@ -524,7 +546,7 @@
     "clicks": 1,
     "impressions": 46,
     "ctr": 2.17,
-    "position": 19.2
+    "position": 19.1
    },
    {
     "country": "bgd",
@@ -536,9 +558,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 37.7
+    "position": 30
    },
    {
     "country": "idn",
