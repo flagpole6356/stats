@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T12:50:20.920Z",
+  "generated_at": "2026-12-29T12:50:21.394Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -51,7 +51,7 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 4,
+    "sessions": 2,
     "engagedSessions": 0
    }
   ],
@@ -73,8 +73,8 @@
   "pages_7d": [
    {
     "pagePath": "/",
-    "screenPageViews": 4,
-    "activeUsers": 4
+    "screenPageViews": 2,
+    "activeUsers": 2
    }
   ],
   "pages_30d": [
@@ -183,13 +183,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-27",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
-   },
    {
     "date": "2026-11-28",
     "clicks": 0,
@@ -392,6 +385,13 @@
     "impressions": 10,
     "ctr": 0,
     "position": 12.3
+   },
+   {
+    "date": "2026-12-27",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 15
    }
   ],
   "queries": [
@@ -451,7 +451,7 @@
     "clicks": 1,
     "impressions": 21,
     "ctr": 4.76,
-    "position": 6.4
+    "position": 6.8
    },
    {
     "page": "https://quitnursing.com/",
@@ -463,9 +463,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
     "clicks": 0,
-    "impressions": 19,
+    "impressions": 24,
     "ctr": 0,
-    "position": 7.3
+    "position": 7.6
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -484,9 +484,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
-    "position": 58.3
+    "position": 38.2
    },
    {
     "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
@@ -512,9 +512,9 @@
    {
     "page": "https://quitnursing.com/calculator/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 32
+    "position": 43.3
    },
    {
     "page": "https://quitnursing.com/contact/",
@@ -600,16 +600,16 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 59,
-    "ctr": 1.69,
-    "position": 13.7
+    "impressions": 64,
+    "ctr": 1.56,
+    "position": 13.5
    },
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 29,
+    "impressions": 32,
     "ctr": 0,
-    "position": 16.2
+    "position": 17.3
    },
    {
     "device": "TABLET",
@@ -623,9 +623,9 @@
    {
     "country": "usa",
     "clicks": 1,
-    "impressions": 65,
-    "ctr": 1.54,
-    "position": 12.1
+    "impressions": 67,
+    "ctr": 1.49,
+    "position": 12.9
    },
    {
     "country": "aus",
@@ -651,9 +651,23 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0,
-    "position": 7
+    "position": 7.9
+   },
+   {
+    "country": "chn",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "country": "esp",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    },
    {
     "country": "gbr",
@@ -693,9 +707,9 @@
    {
     "country": "phl",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 11
+    "position": 9
    },
    {
     "country": "pol",
