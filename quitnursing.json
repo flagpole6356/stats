@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T12:50:21.394Z",
+  "generated_at": "2026-12-30T12:50:21.057Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -183,13 +183,6 @@
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-28",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 9.5
-   },
    {
     "date": "2026-11-29",
     "clicks": 0,
@@ -392,15 +385,22 @@
     "impressions": 9,
     "ctr": 0,
     "position": 15
+   },
+   {
+    "date": "2026-12-28",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 20.8
    }
   ],
   "queries": [
    {
     "query": "arc'teryx beta ar review",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 7,
     "ctr": 0,
-    "position": 6
+    "position": 23.3
    },
    {
     "query": "arc'teryx trash can review 2024",
@@ -433,9 +433,9 @@
    {
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 13.8
+    "position": 14.8
    },
    {
     "query": "quitting nursing",
@@ -456,16 +456,16 @@
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 9,
     "ctr": 0,
-    "position": 22.3
+    "position": 26.6
    },
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
     "clicks": 0,
-    "impressions": 24,
+    "impressions": 32,
     "ctr": 0,
-    "position": 7.6
+    "position": 10.9
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -505,9 +505,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 18.4
+    "position": 20.5
    },
    {
     "page": "https://quitnursing.com/calculator/",
@@ -543,9 +543,9 @@
     "page": "https://quitnursing.com/",
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 13.8
+    "position": 14.8
    },
    {
     "page": "https://quitnursing.com/",
@@ -559,9 +559,9 @@
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
     "query": "arc'teryx beta ar review",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 7,
     "ctr": 0,
-    "position": 6
+    "position": 23.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
@@ -600,16 +600,16 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 64,
-    "ctr": 1.56,
-    "position": 13.5
+    "impressions": 61,
+    "ctr": 1.64,
+    "position": 13.6
    },
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 39,
     "ctr": 0,
-    "position": 17.3
+    "position": 18.3
    },
    {
     "device": "TABLET",
@@ -623,9 +623,9 @@
    {
     "country": "usa",
     "clicks": 1,
-    "impressions": 67,
-    "ctr": 1.49,
-    "position": 12.9
+    "impressions": 72,
+    "ctr": 1.39,
+    "position": 14.1
    },
    {
     "country": "aus",
@@ -644,9 +644,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 2,
     "ctr": 0,
-    "position": 30
+    "position": 50.5
    },
    {
     "country": "can",
@@ -675,6 +675,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "country": "hkg",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    },
    {
     "country": "idn",
