@@ -1,19 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T12:50:21.057Z",
+  "generated_at": "2026-12-31T12:50:21.004Z",
   "site": "quitnursing.com",
   "errors": []
  },
  "ga4": {
   "daily": [
-   {
-    "date": "20261130",
-    "sessions": 3,
-    "activeUsers": 3,
-    "newUsers": 2,
-    "engagedSessions": 1,
-    "screenPageViews": 11
-   },
    {
     "date": "20261203",
     "sessions": 1,
@@ -45,6 +37,14 @@
     "newUsers": 2,
     "engagedSessions": 0,
     "screenPageViews": 2
+   },
+   {
+    "date": "20261230",
+    "sessions": 2,
+    "activeUsers": 2,
+    "newUsers": 1,
+    "engagedSessions": 1,
+    "screenPageViews": 3
    }
   ],
   "by_source_7d": [
@@ -52,21 +52,21 @@
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
     "sessions": 2,
-    "engagedSessions": 0
+    "engagedSessions": 1
    }
   ],
   "by_source_30d": [
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 9,
+    "sessions": 8,
     "engagedSessions": 1
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 9,
+    "sessions": 8,
     "engagedSessions": 1
    }
   ],
@@ -75,47 +75,22 @@
     "pagePath": "/",
     "screenPageViews": 2,
     "activeUsers": 2
+   },
+   {
+    "pagePath": "/blog/posts/how-i-sold-my-grandfathers-bmw-in-days-on-facebook-marketplace/",
+    "screenPageViews": 1,
+    "activeUsers": 1
    }
   ],
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 10,
-    "activeUsers": 9,
+    "screenPageViews": 8,
+    "activeUsers": 8,
     "userEngagementDuration": 7
    },
    {
-    "pagePath": "/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
-    "screenPageViews": 2,
-    "activeUsers": 1,
-    "userEngagementDuration": 0
-   },
-   {
-    "pagePath": "/blog/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 0
-   },
-   {
-    "pagePath": "/blog/posts/how-i-cut-my-beauty-budget-from-560-to-87-a-month/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 0
-   },
-   {
-    "pagePath": "/blog/posts/the-path-forward-monthly-spend-examination-plan/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 7
-   },
-   {
-    "pagePath": "/recs/",
-    "screenPageViews": 1,
-    "activeUsers": 1,
-    "userEngagementDuration": 2
-   },
-   {
-    "pagePath": "/start-here/",
+    "pagePath": "/blog/posts/how-i-sold-my-grandfathers-bmw-in-days-on-facebook-marketplace/",
     "screenPageViews": 1,
     "activeUsers": 1,
     "userEngagementDuration": 0
@@ -124,7 +99,7 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 7
+    "sessions": 6
    },
    {
     "country": "Saudi Arabia",
@@ -138,7 +113,7 @@
   "by_device_30d": [
    {
     "deviceCategory": "mobile",
-    "sessions": 6,
+    "sessions": 5,
     "engagedSessions": 1
    },
    {
@@ -150,7 +125,7 @@
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 8
+    "sessions": 7
    },
    {
     "newVsReturning": "returning",
@@ -160,36 +135,25 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 17
-   },
-   {
-    "eventName": "session_start",
     "eventCount": 9
    },
    {
-    "eventName": "first_visit",
+    "eventName": "session_start",
     "eventCount": 8
    },
    {
-    "eventName": "user_engagement",
-    "eventCount": 3
+    "eventName": "first_visit",
+    "eventCount": 7
    },
    {
-    "eventName": "scroll",
-    "eventCount": 1
+    "eventName": "user_engagement",
+    "eventCount": 2
    }
   ],
   "outbound_clicks_30d": []
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-29",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 83
-   },
    {
     "date": "2026-11-30",
     "clicks": 0,
@@ -392,6 +356,13 @@
     "impressions": 8,
     "ctr": 0,
     "position": 20.8
+   },
+   {
+    "date": "2026-12-29",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 6.2
    }
   ],
   "queries": [
@@ -449,9 +420,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/five-shifts-in-a-row-how-i-survive-a-nursing-hell-week/",
     "clicks": 1,
-    "impressions": 21,
-    "ctr": 4.76,
-    "position": 6.8
+    "impressions": 24,
+    "ctr": 4.17,
+    "position": 6.5
    },
    {
     "page": "https://quitnursing.com/",
@@ -463,9 +434,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 38,
     "ctr": 0,
-    "position": 10.9
+    "position": 10.2
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -484,9 +455,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/quit-nursing-with-intention-not-burnout-my-three-part-plan/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 3,
     "ctr": 0,
-    "position": 38.2
+    "position": 8.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
@@ -512,9 +483,9 @@
    {
     "page": "https://quitnursing.com/calculator/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 43.3
+    "position": 35.3
    },
    {
     "page": "https://quitnursing.com/contact/",
@@ -600,16 +571,16 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 61,
-    "ctr": 1.64,
-    "position": 13.6
+    "impressions": 63,
+    "ctr": 1.59,
+    "position": 10.9
    },
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 39,
+    "impressions": 45,
     "ctr": 0,
-    "position": 18.3
+    "position": 16.7
    },
    {
     "device": "TABLET",
@@ -623,9 +594,9 @@
    {
     "country": "usa",
     "clicks": 1,
-    "impressions": 72,
-    "ctr": 1.39,
-    "position": 14.1
+    "impressions": 79,
+    "ctr": 1.27,
+    "position": 13.4
    },
    {
     "country": "aus",
@@ -635,25 +606,25 @@
     "position": 11
    },
    {
-    "country": "bgd",
+    "country": "bra",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 72
-   },
-   {
-    "country": "bra",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 50.5
+    "position": 7
    },
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 10,
     "ctr": 0,
-    "position": 7.9
+    "position": 7.4
+   },
+   {
+    "country": "che",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "country": "chn",
