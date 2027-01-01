@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T12:50:21.004Z",
+  "generated_at": "2027-01-01T12:50:20.984Z",
   "site": "quitnursing.com",
   "errors": []
  },
@@ -45,13 +45,21 @@
     "newUsers": 1,
     "engagedSessions": 1,
     "screenPageViews": 3
+   },
+   {
+    "date": "20261231",
+    "sessions": 2,
+    "activeUsers": 2,
+    "newUsers": 2,
+    "engagedSessions": 0,
+    "screenPageViews": 2
    }
   ],
   "by_source_7d": [
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 2,
+    "sessions": 4,
     "engagedSessions": 1
    }
   ],
@@ -59,22 +67,22 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 8,
+    "sessions": 10,
     "engagedSessions": 1
    }
   ],
   "landing_pages_30d": [
    {
     "landingPage": "/",
-    "sessions": 8,
+    "sessions": 10,
     "engagedSessions": 1
    }
   ],
   "pages_7d": [
    {
     "pagePath": "/",
-    "screenPageViews": 2,
-    "activeUsers": 2
+    "screenPageViews": 4,
+    "activeUsers": 4
    },
    {
     "pagePath": "/blog/posts/how-i-sold-my-grandfathers-bmw-in-days-on-facebook-marketplace/",
@@ -85,9 +93,9 @@
   "pages_30d": [
    {
     "pagePath": "/",
-    "screenPageViews": 8,
-    "activeUsers": 8,
-    "userEngagementDuration": 7
+    "screenPageViews": 10,
+    "activeUsers": 10,
+    "userEngagementDuration": 9
    },
    {
     "pagePath": "/blog/posts/how-i-sold-my-grandfathers-bmw-in-days-on-facebook-marketplace/",
@@ -99,7 +107,11 @@
   "by_country_30d": [
    {
     "country": "United States",
-    "sessions": 6
+    "sessions": 7
+   },
+   {
+    "country": "Iran",
+    "sessions": 1
    },
    {
     "country": "Saudi Arabia",
@@ -112,20 +124,20 @@
   ],
   "by_device_30d": [
    {
+    "deviceCategory": "desktop",
+    "sessions": 5,
+    "engagedSessions": 0
+   },
+   {
     "deviceCategory": "mobile",
     "sessions": 5,
     "engagedSessions": 1
-   },
-   {
-    "deviceCategory": "desktop",
-    "sessions": 3,
-    "engagedSessions": 0
    }
   ],
   "new_returning_30d": [
    {
     "newVsReturning": "new",
-    "sessions": 7
+    "sessions": 9
    },
    {
     "newVsReturning": "returning",
@@ -135,32 +147,25 @@
   "events_30d": [
    {
     "eventName": "page_view",
-    "eventCount": 9
+    "eventCount": 11
    },
    {
     "eventName": "session_start",
-    "eventCount": 8
+    "eventCount": 10
    },
    {
     "eventName": "first_visit",
-    "eventCount": 7
+    "eventCount": 9
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 2
+    "eventCount": 4
    }
   ],
   "outbound_clicks_30d": []
  },
  "gsc": {
   "daily": [
-   {
-    "date": "2026-11-30",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 9.3
-   },
    {
     "date": "2026-12-01",
     "clicks": 0,
@@ -363,9 +368,23 @@
     "impressions": 10,
     "ctr": 0,
     "position": 6.2
+   },
+   {
+    "date": "2026-12-30",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 9.3
    }
   ],
   "queries": [
+   {
+    "query": "arc teryx beta ar jacket review",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
    {
     "query": "arc'teryx beta ar review",
     "clicks": 0,
@@ -388,6 +407,13 @@
     "position": 45
    },
    {
+    "query": "beta ar review",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
     "query": "can i afford to quit my job calculator",
     "clicks": 0,
     "impressions": 1,
@@ -402,11 +428,18 @@
     "position": 7
    },
    {
+    "query": "libby vs audible",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 30
+   },
+   {
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 14.8
+    "position": 16.3
    },
    {
     "query": "quitting nursing",
@@ -422,21 +455,21 @@
     "clicks": 1,
     "impressions": 24,
     "ctr": 4.17,
-    "position": 6.5
+    "position": 6.3
    },
    {
     "page": "https://quitnursing.com/",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 8,
     "ctr": 0,
-    "position": 26.6
+    "position": 28.8
    },
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
     "clicks": 0,
-    "impressions": 38,
+    "impressions": 42,
     "ctr": 0,
-    "position": 10.2
+    "position": 9.7
    },
    {
     "page": "https://quitnursing.com/blog/posts/i-switched-internet-providers-and-saved-0-01-a-month-it-was-still-worth-it/",
@@ -462,9 +495,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/the-path-forward-monthly-spend-examination-plan/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0,
-    "position": 19.3
+    "position": 22.3
    },
    {
     "page": "https://quitnursing.com/blog/posts/travel-hacking-for-beginners-my-first-two-tries-with-chase-points/",
@@ -476,9 +509,9 @@
    {
     "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 20.5
+    "position": 22.4
    },
    {
     "page": "https://quitnursing.com/calculator/",
@@ -514,9 +547,9 @@
     "page": "https://quitnursing.com/",
     "query": "quit nursing",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 14.8
+    "position": 16.3
    },
    {
     "page": "https://quitnursing.com/",
@@ -525,6 +558,14 @@
     "impressions": 3,
     "ctr": 0,
     "position": 54.7
+   },
+   {
+    "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
+    "query": "arc teryx beta ar jacket review",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
    },
    {
     "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
@@ -543,6 +584,14 @@
     "position": 7
    },
    {
+    "page": "https://quitnursing.com/blog/posts/arcteryx-beta-ar-review-after-10-years-and-what-to-do-when-it-rips/",
+    "query": "beta ar review",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
     "page": "https://quitnursing.com/blog/posts/my-dog-tore-my-500-arcteryx-jacket-repairing-it-cost-179/",
     "query": "does arc'teryx repair jackets, and what does it cost?",
     "clicks": 0,
@@ -559,6 +608,14 @@
     "position": 45
    },
    {
+    "page": "https://quitnursing.com/blog/posts/why-i-canceled-audible-and-switched-to-libby-for-free-audiobooks/",
+    "query": "libby vs audible",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 30
+   },
+   {
     "page": "https://quitnursing.com/calculator/",
     "query": "can i afford to quit my job calculator",
     "clicks": 0,
@@ -571,16 +628,16 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 63,
-    "ctr": 1.59,
+    "impressions": 61,
+    "ctr": 1.64,
     "position": 10.9
    },
    {
     "device": "DESKTOP",
     "clicks": 0,
-    "impressions": 45,
+    "impressions": 50,
     "ctr": 0,
-    "position": 16.7
+    "position": 16
    },
    {
     "device": "TABLET",
@@ -594,9 +651,9 @@
    {
     "country": "usa",
     "clicks": 1,
-    "impressions": 79,
-    "ctr": 1.27,
-    "position": 13.4
+    "impressions": 81,
+    "ctr": 1.23,
+    "position": 13
    },
    {
     "country": "aus",
@@ -685,9 +742,9 @@
    {
     "country": "phl",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 9
+    "position": 14.3
    },
    {
     "country": "pol",
